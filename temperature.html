@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperatur Converter</title>
+    <link rel="stylesheet" href="temperature.css">
+</head>
+<body>
+    <div class="whole">
+        <h1 class="header" id="head1">Temperature Converter</h1>
+        <input id ="inp" type="number" value="0"><br>
+        <label class="rad"><input type="radio" id="rad1" checked name="radio">Celsius ➡ Fahrenheiht</label><br>
+        <label class="rad"><input type="radio" id="rad2" name="radio">Fahrenheiht ➡ Celsius</label><br>
+        <button type="submit" id="sub" onclick="converted()">Submit</button>
+        <p id="result"></p>
+    </div>
+
+    <script src="temperature.js"></script>
+</body>
+</html>

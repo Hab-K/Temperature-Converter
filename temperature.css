@@ -1,0 +1,52 @@
+
+
+body {
+   font-family: cursive;
+}
+.header {
+    color:rgba(69, 69, 205, 0.925);
+}
+.whole{
+    background-color: hsla(210, 44%, 54%, 0.964);
+    text-align: center;
+    margin: 10% 20% auto 30%;
+    width: 400px;
+    min-height: 200px; 
+    border-style:solid;
+    border-width: 1px;
+    border-color: rgb(165, 165, 155);
+    border-radius: 30px;
+    box-shadow: 2px 2px 20px 2px rgba(132, 80, 180, 0.937);
+} 
+#inp, #rad1, #rad2{
+    margin-bottom: 10px;
+    font-size: 1.2em;
+}
+.rad {
+    color:rgb(54, 223, 20);
+    font-size: 1.2em;
+}
+#inp {
+    border-radius: 5px;
+    border-color:rgb(190, 190, 145);
+    border-style: solid;
+    text-align: center;
+}
+#sub {
+    margin-top: 20px;
+    background-color: rgb(164, 164, 241);
+    border: none;
+    border-radius: 5px;
+    padding: 4px 10px;
+    transition: background-color 0.2s;
+}
+#sub:hover {
+    cursor: pointer;
+    background-color:rgb(117, 117, 215)
+}
+#result {
+    color: blue;
+    font-size: 1.5em;
+    margin-top: 10px;
+
+}
